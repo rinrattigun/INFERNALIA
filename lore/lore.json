@@ -1552,6 +1552,10 @@
         ],
         [
           {
+            "id": "char-21",
+            "role": "Возлюбленный Джуна"
+          },
+          {
             "id": "char-03",
             "role": "Младший брат Рея"
           },
@@ -1639,6 +1643,10 @@
         [
           "char-01",
           "char-02"
+        ],
+        [
+          "char-21",
+          "char-03"
         ]
       ],
       "unplaced": []
@@ -1669,6 +1677,16 @@
           {
             "id": "char-10",
             "role": "Младший сын"
+          },
+          {
+            "id": "char-09",
+            "role": "Супруг Каина"
+          }
+        ],
+        [
+          {
+            "id": "char-13",
+            "role": "Сын Каина и Харуки"
           }
         ]
       ],
@@ -1702,15 +1720,25 @@
           "parent": "char-11",
           "child": "char-10",
           "adopted": false
+        },
+        {
+          "parent": "char-10",
+          "child": "char-13",
+          "adopted": null
+        },
+        {
+          "parent": "char-09",
+          "child": "char-13",
+          "adopted": null
         }
       ],
-      "partners": [],
-      "unplaced": [
-        {
-          "id": "char-13",
-          "role": "Точное место в родословной уточняется"
-        }
-      ]
+      "partners": [
+        [
+          "char-10",
+          "char-09"
+        ]
+      ],
+      "unplaced": []
     }
   ],
   "relationships": {
@@ -2058,9 +2086,10 @@
         "a": "char-09",
         "b": "char-10",
         "types": [
-          "love"
+          "love",
+          "family"
         ],
-        "note": "Партнёры; знакомство в Токио-3"
+        "note": "Супруги; знакомство в Токио-3"
       },
       {
         "a": "char-10",
@@ -2103,6 +2132,1346 @@
           "enemy"
         ],
         "note": "Круг Гнева захвачен Люцифером"
+      },
+      {
+        "a": "char-13",
+        "b": "char-19",
+        "types": [
+          "stranger"
+        ],
+        "note": "Мугэ — внук Люцифера, но они лично незнакомы. Мугэ знает о дурном характере деда."
+      },
+      {
+        "a": "char-11",
+        "b": "char-13",
+        "types": [
+          "family"
+        ],
+        "note": "Бабушка и внук"
+      },
+      {
+        "a": "char-10",
+        "b": "char-13",
+        "types": [
+          "family"
+        ],
+        "note": "Любимый сын"
+      },
+      {
+        "a": "char-12",
+        "b": "char-13",
+        "types": [
+          "family"
+        ],
+        "note": "Племянник"
+      },
+      {
+        "a": "char-13",
+        "b": "char-20",
+        "types": [
+          "family"
+        ],
+        "note": "Племянник"
+      },
+      {
+        "a": "char-03",
+        "b": "char-21",
+        "types": [
+          "love"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-02",
+        "b": "char-21",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-01",
+        "b": "char-21",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-04",
+        "b": "char-21",
+        "types": [
+          "friend",
+          "family"
+        ],
+        "note": "Лиа уважает избранника сына"
+      },
+      {
+        "a": "char-09",
+        "b": "char-19",
+        "types": [
+          "enemy"
+        ],
+        "note": "Харуки ненавидит Люцифера за издевательства над супругом Каином"
+      },
+      {
+        "a": "char-09",
+        "b": "char-11",
+        "types": [
+          "family",
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-09",
+        "b": "char-20",
+        "types": [
+          "friend",
+          "family"
+        ],
+        "note": "Подколы"
+      },
+      {
+        "a": "char-09",
+        "b": "char-12",
+        "types": [
+          "friend",
+          "family"
+        ],
+        "note": "Харуки жалеет Кассию"
+      },
+      {
+        "a": "char-09",
+        "b": "char-17",
+        "types": [
+          "friend"
+        ],
+        "note": "Харуки испытывает неприязнь к бывшей невесте Каина"
+      },
+      {
+        "a": "char-04",
+        "b": "char-15",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-04",
+        "b": "char-16",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-16",
+        "b": "char-19",
+        "types": [
+          "enemy"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-14",
+        "b": "char-19",
+        "types": [
+          "friend"
+        ],
+        "note": "Бывшие товарищи; Асмодей мёртв"
+      },
+      {
+        "a": "char-17",
+        "b": "char-19",
+        "types": [
+          "enemy"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-10",
+        "b": "char-18",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-04",
+        "b": "char-18",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-15",
+        "b": "char-18",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-01",
+        "b": "char-09",
+        "types": [
+          "friend",
+          "family"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-01",
+        "b": "char-10",
+        "types": [
+          "friend",
+          "family"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-01",
+        "b": "char-11",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-01",
+        "b": "char-12",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-01",
+        "b": "char-13",
+        "types": [
+          "friend"
+        ],
+        "note": "Сора ласкова с малышом"
+      },
+      {
+        "a": "char-01",
+        "b": "char-14",
+        "types": [
+          "ex",
+          "enemy"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-01",
+        "b": "char-15",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-01",
+        "b": "char-16",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-01",
+        "b": "char-17",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-01",
+        "b": "char-18",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-01",
+        "b": "char-19",
+        "types": [
+          "enemy"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-01",
+        "b": "char-20",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-02",
+        "b": "char-09",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-02",
+        "b": "char-10",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-02",
+        "b": "char-11",
+        "types": [
+          "enemy"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-02",
+        "b": "char-12",
+        "types": [
+          "enemy"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-02",
+        "b": "char-13",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-02",
+        "b": "char-14",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-02",
+        "b": "char-15",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-02",
+        "b": "char-16",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-02",
+        "b": "char-17",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-02",
+        "b": "char-18",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-02",
+        "b": "char-19",
+        "types": [
+          "enemy"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-02",
+        "b": "char-20",
+        "types": [
+          "enemy"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-03",
+        "b": "char-09",
+        "types": [
+          "friend"
+        ],
+        "note": "Подколы"
+      },
+      {
+        "a": "char-03",
+        "b": "char-10",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-03",
+        "b": "char-11",
+        "types": [
+          "family",
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-03",
+        "b": "char-12",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-03",
+        "b": "char-13",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-03",
+        "b": "char-14",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-03",
+        "b": "char-15",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-03",
+        "b": "char-16",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-03",
+        "b": "char-17",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-03",
+        "b": "char-18",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-03",
+        "b": "char-19",
+        "types": [
+          "enemy"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-03",
+        "b": "char-20",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-04",
+        "b": "char-09",
+        "types": [
+          "friend",
+          "family"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-04",
+        "b": "char-10",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-04",
+        "b": "char-11",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-04",
+        "b": "char-12",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-04",
+        "b": "char-13",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-04",
+        "b": "char-17",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-04",
+        "b": "char-20",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-05",
+        "b": "char-09",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-05",
+        "b": "char-10",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-05",
+        "b": "char-11",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-05",
+        "b": "char-12",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-05",
+        "b": "char-13",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-05",
+        "b": "char-14",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-05",
+        "b": "char-15",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-05",
+        "b": "char-16",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-05",
+        "b": "char-17",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-05",
+        "b": "char-18",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-05",
+        "b": "char-19",
+        "types": [
+          "enemy"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-05",
+        "b": "char-20",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-05",
+        "b": "char-21",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-06",
+        "b": "char-09",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-06",
+        "b": "char-10",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-06",
+        "b": "char-11",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-06",
+        "b": "char-12",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-06",
+        "b": "char-13",
+        "types": [
+          "friend"
+        ],
+        "note": "Нравятся друг другу"
+      },
+      {
+        "a": "char-06",
+        "b": "char-14",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-06",
+        "b": "char-15",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-06",
+        "b": "char-16",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-06",
+        "b": "char-17",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-06",
+        "b": "char-18",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-06",
+        "b": "char-19",
+        "types": [
+          "enemy"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-06",
+        "b": "char-20",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-06",
+        "b": "char-21",
+        "types": [
+          "friend",
+          "family"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-07",
+        "b": "char-09",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-07",
+        "b": "char-10",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-07",
+        "b": "char-11",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-07",
+        "b": "char-12",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-07",
+        "b": "char-13",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-07",
+        "b": "char-14",
+        "types": [
+          "enemy"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-07",
+        "b": "char-15",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-07",
+        "b": "char-16",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-07",
+        "b": "char-17",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-07",
+        "b": "char-18",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-07",
+        "b": "char-19",
+        "types": [
+          "enemy"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-07",
+        "b": "char-20",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-07",
+        "b": "char-21",
+        "types": [
+          "family",
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-08",
+        "b": "char-09",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-08",
+        "b": "char-10",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-08",
+        "b": "char-11",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-08",
+        "b": "char-12",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-08",
+        "b": "char-13",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-08",
+        "b": "char-14",
+        "types": [
+          "enemy"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-08",
+        "b": "char-15",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-08",
+        "b": "char-16",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-08",
+        "b": "char-17",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-08",
+        "b": "char-18",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-08",
+        "b": "char-19",
+        "types": [
+          "enemy"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-08",
+        "b": "char-20",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-08",
+        "b": "char-21",
+        "types": [
+          "friend",
+          "family"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-09",
+        "b": "char-13",
+        "types": [
+          "family"
+        ],
+        "note": "Мугэ — сын Харуки"
+      },
+      {
+        "a": "char-09",
+        "b": "char-14",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-09",
+        "b": "char-15",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-09",
+        "b": "char-16",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-09",
+        "b": "char-18",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-09",
+        "b": "char-21",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-10",
+        "b": "char-14",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-10",
+        "b": "char-15",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-10",
+        "b": "char-16",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-10",
+        "b": "char-21",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-11",
+        "b": "char-14",
+        "types": [
+          "enemy"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-11",
+        "b": "char-15",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-11",
+        "b": "char-16",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-11",
+        "b": "char-17",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-11",
+        "b": "char-18",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-11",
+        "b": "char-21",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-12",
+        "b": "char-14",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-12",
+        "b": "char-15",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-12",
+        "b": "char-16",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-12",
+        "b": "char-17",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-12",
+        "b": "char-18",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-12",
+        "b": "char-21",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-13",
+        "b": "char-14",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-13",
+        "b": "char-15",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-13",
+        "b": "char-16",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-13",
+        "b": "char-17",
+        "types": [
+          "enemy"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-13",
+        "b": "char-18",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-13",
+        "b": "char-21",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-14",
+        "b": "char-15",
+        "types": [
+          "enemy"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-14",
+        "b": "char-16",
+        "types": [
+          "enemy"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-14",
+        "b": "char-17",
+        "types": [
+          "stranger"
+        ],
+        "note": "Нейтралитет"
+      },
+      {
+        "a": "char-14",
+        "b": "char-18",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-14",
+        "b": "char-20",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-14",
+        "b": "char-21",
+        "types": [
+          "stranger"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-15",
+        "b": "char-17",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-15",
+        "b": "char-20",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-15",
+        "b": "char-21",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-16",
+        "b": "char-17",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-16",
+        "b": "char-18",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-16",
+        "b": "char-20",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-16",
+        "b": "char-21",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-17",
+        "b": "char-18",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-17",
+        "b": "char-20",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-17",
+        "b": "char-21",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-18",
+        "b": "char-19",
+        "types": [
+          "enemy"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-18",
+        "b": "char-20",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-18",
+        "b": "char-21",
+        "types": [
+          "friend"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-19",
+        "b": "char-21",
+        "types": [
+          "enemy"
+        ],
+        "note": ""
+      },
+      {
+        "a": "char-20",
+        "b": "char-21",
+        "types": [
+          "friend"
+        ],
+        "note": ""
       }
     ]
   }
