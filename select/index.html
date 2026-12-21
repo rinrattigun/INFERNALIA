@@ -20,9 +20,9 @@ function render(){
 list.innerHTML=['main','other'].map(group=>`<h2 class="group">${group==='main'?'Основные персонажи':'Другие персонажи'}</h2><div class="grid">${characters.filter(c=>c.group===group).map(c=>`<button class="tile ${c.id===current.id?'active':''}" data-id="${c.id}">${c.image?`<img src="${c.image}" alt="">`:'<div class="blank">✧</div>'}<span>${c.name}</span></button>`).join('')}</div>`).join('');
 list.querySelectorAll('[data-id]').forEach(b=>b.addEventListener('click',()=>choose(b.dataset.id)));
 const desc=document.createElement('p');desc.textContent=current.description||'Описание появится после дополнения лора.';
-detail.innerHTML=`${current.image?`<img src="${current.image}" alt="Портрет персонажа">`:'<div class="blank">Портрет будет добавлен</div>'}<div><div class="eyebrow">ВЫБРАННАЯ ИСТОРИЯ</div><h2></h2><div id="desc"></div><p class="note">${current.id==='char-02'?'Глава I · Цена одного вечера. Авторская история с выборами и двумя концовками, без API.':'Сюжетные главы пока не подключены. Можно открыть демонстрационный экран новеллы с выбранным героем.'}</p><div class="actions"><button id="start">${current.id==='char-02'?'Начать историю':'Начать · демо'}</button><button id="card">Карточка персонажа</button></div></div>`;
+detail.innerHTML=`${current.image?`<img src="${current.image}" alt="Портрет персонажа">`:'<div class="blank">Портрет будет добавлен</div>'}<div><div class="eyebrow">ВЫБРАННАЯ ИСТОРИЯ</div><h2></h2><div id="desc"></div><p class="note">${current.id==='char-02'?'Глава I · Цена одного вечера. Обновлённая глава: интрига, последствия решений и две концовки. Без API.':'Сюжетные главы пока не подключены. Можно открыть демонстрационный экран новеллы с выбранным героем.'}</p><div class="actions"><button id="start">${current.id==='char-02'?'Начать историю':'Начать · демо'}</button><button id="card">Карточка персонажа</button></div></div>`;
 detail.querySelector('h2').textContent=current.name;detail.querySelector('#desc').append(desc);
-detail.querySelector('#start').onclick=()=>{location.href='../mode/index.html?hero='+encodeURIComponent(current.id);};
+detail.querySelector('#start').onclick=()=>{location.href='../mode/index.html?v=10&hero='+encodeURIComponent(current.id);};
 detail.querySelector('#card').onclick=()=>location.href='../characters/index.html?id='+encodeURIComponent(current.id);
 }
 render();

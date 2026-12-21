@@ -33,7 +33,7 @@ h1{font:400 clamp(36px,6.1vw,66px)/1.07 'Cinzel Decorative',Georgia,serif;letter
 <div class="sigil" aria-hidden="true"><svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="currentColor" stroke-width="1.6"><path d="M50 72C18 72 9 44 14 29C32 31 43 48 50 72ZM50 72C82 72 91 44 86 29C68 31 57 48 50 72Z"/><path d="M50 71C33 50 35 33 50 18C65 33 67 50 50 71Z"/><path d="M50 76C24 83 11 68 4 54C23 55 35 61 50 76ZM50 76C76 83 89 68 96 54C77 55 65 61 50 76Z"/><path d="M24 15C11 25 8 41 13 54M76 15C89 25 92 41 87 54"/><path d="M40 89H60"/></g></svg></div>
 <h1>INFERNALIA</h1><div class="jp" lang="ja">インフェルナリア</div><div class="subtitle">Сказания преисподней</div><div class="rule" aria-hidden="true"></div>
 <nav class="menu" aria-label="Главное меню">
-<a class="primary" href="select/index.html">Начать игру</a>
+<a class="primary" href="select/index.html?v=10">Начать игру</a>
 <button id="continue" type="button" title="Открыть сохранения">Продолжить</button>
 <a href="lore/grimoire.html">Гримуар</a>
 <div class="secondary">
@@ -45,6 +45,6 @@ h1{font:400 clamp(36px,6.1vw,66px)/1.07 'Cinzel Decorative',Georgia,serif;letter
 <div class="moons" aria-hidden="true">☾ ☽ ● ☾ ☽</div><div id="notice" role="status"></div><div class="version">v0.7 beta</div>
 </main><script>
 const notice=document.getElementById('notice');
-document.getElementById('continue').onclick=()=>{location.href='saves/index.html'};
+document.getElementById('continue').onclick=()=>{location.href='saves/index.html?v=10'};
 document.getElementById('playerGallery').onclick=()=>{notice.textContent='Галерея игрока — следующий этап разработки.'};
 </script></body></html>

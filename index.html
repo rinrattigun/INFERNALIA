@@ -12,9 +12,9 @@
 <script src="shared/api.js"></script><script>
 window.infernaliaMusicShell=true;
 const frame=document.getElementById('view'),bgm=document.getElementById('bgm'),toggle=document.getElementById('toggleMusic'),volume=document.getElementById('volume'),status=document.getElementById('musicStatus');
-const allowed=new Set(["menu.html","characters/index.html","select/index.html","story/index.html","mode/index.html","creator/index.html","settings/index.html","lore/grimoire.html","lore/dynasties.html","saves/index.html"]);
-const requested=new URLSearchParams(location.search).get('view')||'menu.html';
-function validView(value){try{const u=new URL(value,location.href);const root=new URL('./',location.href);return u.origin===root.origin&&u.pathname.startsWith(root.pathname)&&allowed.has(u.pathname.slice(root.pathname.length))?u.href:new URL('menu.html',root).href}catch{return new URL('menu.html',location.href).href}}
+const allowed=new Set(["menu.html","characters/index.html","select/index.html","story/index.html","story/rey.html","mode/index.html","creator/index.html","settings/index.html","lore/grimoire.html","lore/dynasties.html","saves/index.html"]);
+const requested=new URLSearchParams(location.search).get('view')||'menu.html?v=10';
+function validView(value){try{const u=new URL(value,location.href);const root=new URL('./',location.href);return u.origin===root.origin&&u.pathname.startsWith(root.pathname)&&allowed.has(u.pathname.slice(root.pathname.length))?u.href:new URL('menu.html?v=10',root).href}catch{return new URL('menu.html?v=10',location.href).href}}
 let autoStart=true,playingRequest=false;
 try{const saved=localStorage.getItem('infernalia_music_volume');if(saved!==null&&Number.isFinite(Number(saved)))volume.value=Math.max(0,Math.min(100,Number(saved)));autoStart=sessionStorage.getItem('infernalia_music_paused')!=='1'}catch{}
 bgm.volume=Number(volume.value)/100;
