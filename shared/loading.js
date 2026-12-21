@@ -1,1 +1,19 @@
-window.InfernaliaLoading=Object.freeze({show(label='Пробуждение искры…'){let el=document.getElementById('infernal-loading');if(!el){el=document.createElement('div');el.id='infernal-loading';el.className='infernal-loading';el.setAttribute('role','status');el.setAttribute('aria-live','polite');el.innerHTML='<div class="infernal-loading-inner"><svg class="infernal-flame" viewBox="0 0 80 100" aria-hidden="true"><path fill="#8f382e" d="M40 3C47 27 72 43 70 66 68 85 55 96 40 96 19 96 9 82 10 66 11 49 23 43 24 28 31 39 34 39 35 26Z"/><path fill="#df9450" d="M42 20C46 43 62 52 60 70 58 83 50 91 40 91 25 91 19 80 21 68 23 56 33 51 35 39 39 46 41 36 42 20Z"/><path class="inner" fill="#ffe1a0" d="M40 49C43 63 50 66 50 77 50 84 46 89 40 89 33 89 29 83 30 77 31 69 37 63 40 49Z"/></svg><p></p><small>✦ INFERNALIA ✦</small></div>';document.body.append(el)}el.querySelector('p').textContent=label;el.hidden=false},hide(){const el=document.getElementById('infernal-loading');if(el)el.hidden=true}});
+window.InfernaliaLoading=Object.freeze({
+ show(label='Рождение новой судьбы…'){
+  let el=document.getElementById('infernal-loading');
+  if(!el){
+   el=document.createElement('div');el.id='infernal-loading';el.className='infernal-loading';el.setAttribute('role','status');el.setAttribute('aria-live','polite');
+   el.innerHTML=`<div class="infernal-loading-inner">
+   <svg class="soul-birth" viewBox="0 0 100 120" aria-hidden="true">
+   <defs><radialGradient id="infernal-soul-glow"><stop stop-color="#fce8b6"/><stop offset=".45" stop-color="#bf825b"/><stop offset="1" stop-color="#6f3545" stop-opacity="0"/></radialGradient></defs>
+   <g class="ring"><circle cx="50" cy="60" r="36" stroke="#ad8961" stroke-width=".8" fill="none" stroke-dasharray="3 5"/><circle cx="50" cy="60" r="30" stroke="#ad8961" fill="none"/><path d="M50 24L81 78L19 78Z M50 96L19 42L81 42Z" stroke="#ad8961" fill="none" stroke-width=".8"/></g>
+   <g class="orb"><circle cx="50" cy="60" r="26" fill="url(#infernal-soul-glow)"/></g>
+   <g class="core"><path d="M50 37L61 60L50 83L39 60Z" fill="#e1ae76"/><path d="M50 43L55 60L50 77L45 60Z" fill="#ffefc8"/></g>
+   </svg>
+   <div class="infernal-loading-title">✦ INFERNALIA ✦</div><div class="infernal-loading-text"></div><div class="infernal-loading-note">Искра рождается во тьме</div></div>`;
+   document.body.append(el);
+  }
+  el.querySelector('.infernal-loading-text').textContent=label;el.hidden=false;
+ },
+ hide(){const el=document.getElementById('infernal-loading');if(el)el.hidden=true}
+});
