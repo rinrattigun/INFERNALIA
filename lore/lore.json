@@ -1538,5 +1538,572 @@
       "illustration": null
     }
   ],
-  "credits": "© 2026 Sorrowitch Ruttigun. Исходный текст предоставлен автором."
+  "credits": "© 2026 Sorrowitch Ruttigun. Исходный текст предоставлен автором.",
+  "dynasties": [
+    {
+      "id": "lan",
+      "title": "Династия Лан · Фаврис",
+      "generations": [
+        [
+          {
+            "id": "char-04",
+            "role": "Приёмная мать братьев"
+          }
+        ],
+        [
+          {
+            "id": "char-03",
+            "role": "Младший брат Рея"
+          },
+          {
+            "id": "char-02",
+            "role": "Старший брат Джуна"
+          },
+          {
+            "id": "char-01",
+            "role": "Супруга Рея"
+          }
+        ],
+        [
+          {
+            "id": "char-05",
+            "role": "Сын"
+          },
+          {
+            "id": "char-06",
+            "role": "Приёмная дочь"
+          },
+          {
+            "id": "char-07",
+            "role": "Сын · близнец"
+          },
+          {
+            "id": "char-08",
+            "role": "Сын · близнец"
+          }
+        ]
+      ],
+      "parents": [
+        {
+          "parent": "char-04",
+          "child": "char-02",
+          "adopted": true
+        },
+        {
+          "parent": "char-04",
+          "child": "char-03",
+          "adopted": true
+        },
+        {
+          "parent": "char-01",
+          "child": "char-05",
+          "adopted": false
+        },
+        {
+          "parent": "char-02",
+          "child": "char-05",
+          "adopted": false
+        },
+        {
+          "parent": "char-01",
+          "child": "char-06",
+          "adopted": true
+        },
+        {
+          "parent": "char-02",
+          "child": "char-06",
+          "adopted": true
+        },
+        {
+          "parent": "char-01",
+          "child": "char-07",
+          "adopted": false
+        },
+        {
+          "parent": "char-02",
+          "child": "char-07",
+          "adopted": false
+        },
+        {
+          "parent": "char-01",
+          "child": "char-08",
+          "adopted": false
+        },
+        {
+          "parent": "char-02",
+          "child": "char-08",
+          "adopted": false
+        }
+      ],
+      "partners": [
+        [
+          "char-01",
+          "char-02"
+        ]
+      ],
+      "unplaced": []
+    },
+    {
+      "id": "magnum",
+      "title": "Династия Магнум · Морнингстар",
+      "generations": [
+        [
+          {
+            "id": "char-19",
+            "role": "Отец"
+          },
+          {
+            "id": "char-11",
+            "role": "Мать"
+          }
+        ],
+        [
+          {
+            "id": "char-12",
+            "role": "Старший сын"
+          },
+          {
+            "id": "char-20",
+            "role": "Средний сын"
+          },
+          {
+            "id": "char-10",
+            "role": "Младший сын"
+          }
+        ]
+      ],
+      "parents": [
+        {
+          "parent": "char-19",
+          "child": "char-12",
+          "adopted": false
+        },
+        {
+          "parent": "char-11",
+          "child": "char-12",
+          "adopted": false
+        },
+        {
+          "parent": "char-19",
+          "child": "char-20",
+          "adopted": false
+        },
+        {
+          "parent": "char-11",
+          "child": "char-20",
+          "adopted": false
+        },
+        {
+          "parent": "char-19",
+          "child": "char-10",
+          "adopted": false
+        },
+        {
+          "parent": "char-11",
+          "child": "char-10",
+          "adopted": false
+        }
+      ],
+      "partners": [],
+      "unplaced": [
+        {
+          "id": "char-13",
+          "role": "Точное место в родословной уточняется"
+        }
+      ]
+    }
+  ],
+  "relationships": {
+    "types": [
+      {
+        "id": "enemy",
+        "label": "Вражда",
+        "color": "#e47c79"
+      },
+      {
+        "id": "friend",
+        "label": "Товарищи",
+        "color": "#8fbda5"
+      },
+      {
+        "id": "family",
+        "label": "Семья",
+        "color": "#d5b47d"
+      },
+      {
+        "id": "love",
+        "label": "Возлюбленные",
+        "color": "#e7a5bc"
+      },
+      {
+        "id": "ex",
+        "label": "Бывшие возлюбленные",
+        "color": "#b2a1d6"
+      },
+      {
+        "id": "stranger",
+        "label": "Незнакомцы",
+        "color": "#8a929f"
+      }
+    ],
+    "edges": [
+      {
+        "a": "char-01",
+        "b": "char-02",
+        "types": [
+          "family",
+          "love"
+        ],
+        "note": "Супруги"
+      },
+      {
+        "a": "char-02",
+        "b": "char-03",
+        "types": [
+          "family"
+        ],
+        "note": "Родные братья; Рей старший"
+      },
+      {
+        "a": "char-02",
+        "b": "char-04",
+        "types": [
+          "family"
+        ],
+        "note": "Приёмная мать и сын"
+      },
+      {
+        "a": "char-03",
+        "b": "char-04",
+        "types": [
+          "family"
+        ],
+        "note": "Приёмная мать и сын"
+      },
+      {
+        "a": "char-01",
+        "b": "char-05",
+        "types": [
+          "family"
+        ],
+        "note": "Мать и сын"
+      },
+      {
+        "a": "char-02",
+        "b": "char-05",
+        "types": [
+          "family"
+        ],
+        "note": "Отец и сын"
+      },
+      {
+        "a": "char-03",
+        "b": "char-05",
+        "types": [
+          "family",
+          "friend"
+        ],
+        "note": "Дядя и племянник; лучшие друзья"
+      },
+      {
+        "a": "char-04",
+        "b": "char-05",
+        "types": [
+          "family"
+        ],
+        "note": "Бабушка"
+      },
+      {
+        "a": "char-01",
+        "b": "char-06",
+        "types": [
+          "family"
+        ],
+        "note": "Приёмная дочь"
+      },
+      {
+        "a": "char-02",
+        "b": "char-06",
+        "types": [
+          "family"
+        ],
+        "note": "Приёмная дочь"
+      },
+      {
+        "a": "char-03",
+        "b": "char-06",
+        "types": [
+          "family"
+        ],
+        "note": "Дядя"
+      },
+      {
+        "a": "char-04",
+        "b": "char-06",
+        "types": [
+          "family"
+        ],
+        "note": "Бабушка"
+      },
+      {
+        "a": "char-01",
+        "b": "char-07",
+        "types": [
+          "family"
+        ],
+        "note": "Мать и сын"
+      },
+      {
+        "a": "char-02",
+        "b": "char-07",
+        "types": [
+          "family"
+        ],
+        "note": "Отец и сын"
+      },
+      {
+        "a": "char-03",
+        "b": "char-07",
+        "types": [
+          "family"
+        ],
+        "note": "Дядя"
+      },
+      {
+        "a": "char-04",
+        "b": "char-07",
+        "types": [
+          "family"
+        ],
+        "note": "Бабушка"
+      },
+      {
+        "a": "char-01",
+        "b": "char-08",
+        "types": [
+          "family"
+        ],
+        "note": "Мать и сын"
+      },
+      {
+        "a": "char-02",
+        "b": "char-08",
+        "types": [
+          "family"
+        ],
+        "note": "Отец и сын"
+      },
+      {
+        "a": "char-03",
+        "b": "char-08",
+        "types": [
+          "family"
+        ],
+        "note": "Дядя"
+      },
+      {
+        "a": "char-04",
+        "b": "char-08",
+        "types": [
+          "family"
+        ],
+        "note": "Бабушка"
+      },
+      {
+        "a": "char-05",
+        "b": "char-06",
+        "types": [
+          "family"
+        ],
+        "note": "Брат и/или сестра"
+      },
+      {
+        "a": "char-05",
+        "b": "char-07",
+        "types": [
+          "family"
+        ],
+        "note": "Брат и/или сестра"
+      },
+      {
+        "a": "char-05",
+        "b": "char-08",
+        "types": [
+          "family"
+        ],
+        "note": "Брат и/или сестра"
+      },
+      {
+        "a": "char-06",
+        "b": "char-07",
+        "types": [
+          "family"
+        ],
+        "note": "Брат и/или сестра"
+      },
+      {
+        "a": "char-06",
+        "b": "char-08",
+        "types": [
+          "family"
+        ],
+        "note": "Брат и/или сестра"
+      },
+      {
+        "a": "char-07",
+        "b": "char-08",
+        "types": [
+          "family"
+        ],
+        "note": "Близнецы"
+      },
+      {
+        "a": "char-01",
+        "b": "char-03",
+        "types": [
+          "family"
+        ],
+        "note": "Брат мужа"
+      },
+      {
+        "a": "char-01",
+        "b": "char-04",
+        "types": [
+          "family"
+        ],
+        "note": "Приёмная мать мужа"
+      },
+      {
+        "a": "char-11",
+        "b": "char-19",
+        "types": [
+          "family"
+        ],
+        "note": "Родители Каина, Кагоне и Кассии; романтический статус отдельно уточняется"
+      },
+      {
+        "a": "char-10",
+        "b": "char-19",
+        "types": [
+          "family",
+          "enemy"
+        ],
+        "note": "Отец и младший сын; тяжёлый конфликт"
+      },
+      {
+        "a": "char-10",
+        "b": "char-11",
+        "types": [
+          "family"
+        ],
+        "note": "Мать и сын"
+      },
+      {
+        "a": "char-12",
+        "b": "char-19",
+        "types": [
+          "family"
+        ],
+        "note": "Отец и сын"
+      },
+      {
+        "a": "char-11",
+        "b": "char-12",
+        "types": [
+          "family"
+        ],
+        "note": "Мать и сын"
+      },
+      {
+        "a": "char-19",
+        "b": "char-20",
+        "types": [
+          "family"
+        ],
+        "note": "Отец и сын"
+      },
+      {
+        "a": "char-11",
+        "b": "char-20",
+        "types": [
+          "family"
+        ],
+        "note": "Мать и сын"
+      },
+      {
+        "a": "char-10",
+        "b": "char-12",
+        "types": [
+          "family"
+        ],
+        "note": "Младший и старший братья"
+      },
+      {
+        "a": "char-10",
+        "b": "char-20",
+        "types": [
+          "family"
+        ],
+        "note": "Младший и средний братья"
+      },
+      {
+        "a": "char-12",
+        "b": "char-20",
+        "types": [
+          "family"
+        ],
+        "note": "Старший и средний братья"
+      },
+      {
+        "a": "char-09",
+        "b": "char-10",
+        "types": [
+          "love"
+        ],
+        "note": "Партнёры; знакомство в Токио-3"
+      },
+      {
+        "a": "char-10",
+        "b": "char-17",
+        "types": [
+          "ex",
+          "friend"
+        ],
+        "note": "Бывшие жених и невеста; сейчас друзья"
+      },
+      {
+        "a": "char-15",
+        "b": "char-16",
+        "types": [
+          "love"
+        ],
+        "note": "Пара"
+      },
+      {
+        "a": "char-04",
+        "b": "char-14",
+        "types": [
+          "ex",
+          "enemy"
+        ],
+        "note": "Роман в прошлом; Асмодей пал в битве с Лиа"
+      },
+      {
+        "a": "char-04",
+        "b": "char-19",
+        "types": [
+          "enemy"
+        ],
+        "note": "Сопротивление деспотии Люцифера"
+      },
+      {
+        "a": "char-15",
+        "b": "char-19",
+        "types": [
+          "enemy"
+        ],
+        "note": "Круг Гнева захвачен Люцифером"
+      }
+    ]
+  }
 }
