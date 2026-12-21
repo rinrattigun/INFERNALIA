@@ -1,4 +1,4 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Выбор истории — INFERNALIA</title><link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet"><style>
+<!doctype html><html lang="ru"><head><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' https://openrouter.ai; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Выбор истории — INFERNALIA</title><link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet"><style>
 :root{--gold:#c7a67b;--cream:#f0e6db;--muted:#bdaab8;--line:#81674f}
 *{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--cream);background:radial-gradient(ellipse at 50% 15%,#3b293e,#1d1520 65%,#100c13);font-family:'Cormorant Garamond',Georgia,serif;font-size:21px}
 h1,h2{font-family:'Cinzel Decorative',Georgia,serif}h1{font-size:clamp(27px,4vw,44px);margin:8px 0 4px}h2{font-size:25px}
@@ -20,7 +20,7 @@ list.querySelectorAll('[data-id]').forEach(b=>b.addEventListener('click',()=>cho
 const desc=document.createElement('p');desc.textContent=current.description||'Описание появится после дополнения лора.';
 detail.innerHTML=`${current.image?`<img src="${current.image}" alt="Портрет персонажа">`:'<div class="blank">Портрет будет добавлен</div>'}<div><div class="eyebrow">ВЫБРАННАЯ ИСТОРИЯ</div><h2></h2><div id="desc"></div><p class="note">Сюжетные главы пока не подключены. Можно открыть демонстрационный экран новеллы с выбранным героем.</p><div class="actions"><button id="start">Начать · демо</button><button id="card">Карточка персонажа</button></div></div>`;
 detail.querySelector('h2').textContent=current.name;detail.querySelector('#desc').append(desc);
-detail.querySelector('#start').onclick=()=>{localStorage.setItem('infernalia_demo_save',JSON.stringify({characterId:current.id,characterName:current.name,startedAt:Date.now()}));location.href='../mode/index.html';};
+detail.querySelector('#start').onclick=()=>{location.href='../mode/index.html?hero='+encodeURIComponent(current.id);};
 detail.querySelector('#card').onclick=()=>location.href='../characters/index.html?id='+encodeURIComponent(current.id);
 }
 render();
