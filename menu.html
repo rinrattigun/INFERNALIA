@@ -1,4 +1,48 @@
 <!doctype html><html lang="ru"><head><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' https://openrouter.ai; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>INFERNALIA — Сказания преисподней</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet"><style>
-:root{--gold:#c7a67b;--cream:#f0e6db;--muted:#bdaab8;--line:#81674f}*{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--cream);background:radial-gradient(ellipse at 50% 18%,#38263a,#1d1520 57%,#110d15);font-family:'Cormorant Garamond',Georgia,serif}main{max-width:900px;margin:auto;min-height:100vh;padding:7vh 20px 30px;display:flex;flex-direction:column;align-items:center}.sigil{color:var(--gold);letter-spacing:5px;font-size:19px}h1{font:700 clamp(35px,7vw,75px) 'Cinzel Decorative',Georgia,serif;letter-spacing:3px;margin:20px 0 6px;text-align:center;text-shadow:0 0 30px #c8a37e33}.subtitle{font-size:clamp(15px,2.2vw,23px);color:#d7c2b5;letter-spacing:3px;text-align:center}.rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);width:min(80%,520px);margin:27px 0}.menu{width:min(100%,480px);display:grid;gap:12px}.menu a,.menu button{display:flex;align-items:center;justify-content:center;gap:15px;width:100%;padding:13px 20px;text-align:center;color:var(--cream);background:linear-gradient(100deg,#251b29,#352638,#251b29);border:1px solid var(--line);font:500 25px 'Cormorant Garamond',Georgia,serif;text-decoration:none;cursor:pointer;transition:.2s;position:relative}.menu a:hover,.menu button:hover{border-color:#f0d4a3;background:#463247;box-shadow:0 0 20px #b68d6244}.menu a:before,.menu a:after,.menu button:before,.menu button:after{content:'✦';position:absolute;color:var(--gold);font-size:11px;top:5px}.menu a:before,.menu button:before{left:7px}.menu a:after,.menu button:after{right:7px}.menu .primary{font-size:29px}.menu .disabled{opacity:.52;cursor:not-allowed}.footer{margin-top:auto;padding-top:30px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:18px;color:var(--muted);font-size:18px}.footer button{color:var(--gold);background:transparent;border:1px solid var(--line);padding:8px 12px;font:inherit;cursor:pointer}.footer input{accent-color:var(--gold);width:100px;vertical-align:middle}#notice{min-height:24px;color:#cfb89e;text-align:center;font-size:17px;margin:12px}a:focus-visible,button:focus-visible{outline:2px solid #e8c79d;outline-offset:3px}@media(max-width:480px){main{padding-top:9vh}.subtitle{letter-spacing:1px}.menu a,.menu button{font-size:22px}}
-</style><script>if(window===window.top){const u=new URL("./index.html",location.href);u.searchParams.set('view',"menu.html"+location.search+location.hash);location.replace(u.href)}</script></head><body><main><div class="sigil">✦ ─── ✧ ─── ✦</div><h1>INFERNALIA</h1><div class="subtitle">С К А З А Н И Я &nbsp; П Р Е И С П О Д Н Е Й</div><div class="rule"></div><nav class="menu" aria-label="Главное меню"><a class="primary" href="select/index.html">✧ &nbsp; Новая игра</a><button id="continue" title="Открыть сохранения">◷ &nbsp; Продолжить</button><a href="creator/index.html">♧ &nbsp; Создать персонажа</a><a href="lore/grimoire.html">♧ &nbsp; Лор · Гримуар</a><a href="characters/index.html">♙ &nbsp; Галерея персонажей</a><button id="playerGallery">◇ &nbsp; Галерея игрока</button><a href="settings/index.html">⚙ &nbsp; Настройки ИИ</a></nav><div id="notice" role="status"></div></main><script>
-const notice=document.getElementById('notice');document.getElementById('continue').onclick=()=>{location.href='saves/index.html'};document.getElementById('playerGallery').onclick=()=>{notice.textContent='Галерея игрока — следующий этап разработки.'};</script></body></html>
+:root{color-scheme:dark;--ink:#1a1415;--cream:#f3dccb;--red:#aa3037;--line:#c6a792}
+*{box-sizing:border-box}
+html{min-height:100%;background:#1b1416}
+body{margin:0;min-height:100vh;isolation:isolate;color:var(--cream);font-family:'Cormorant Garamond',Georgia,serif;background:radial-gradient(ellipse at 50% 20%,#4a2228 0,#211719 58%,#120e10 100%)}
+body::before{content:'';position:fixed;inset:0;z-index:-2;background:url('menu-background.jpg') center center / cover no-repeat;opacity:.97}
+body::after{content:'';position:fixed;inset:0;z-index:-1;background:linear-gradient(90deg,transparent 15%,#1d1517f5 35%,#1d1517 50%,#1d1517f5 65%,transparent 85%);pointer-events:none}
+main{width:min(100%,560px);margin:0 auto;min-height:100vh;min-height:100dvh;padding:clamp(20px,5vh,58px) 28px 20px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative}
+.sigil{width:60px;height:60px;color:#e3c3a8;margin-bottom:6px;flex-shrink:0}
+.sigil svg{width:100%;height:100%;display:block}
+h1{font:400 clamp(36px,6.1vw,66px)/1.07 'Cinzel Decorative',Georgia,serif;letter-spacing:.025em;margin:8px 0;color:#f2d8c6;text-shadow:0 2px 12px #10090b}
+.subtitle{font:400 clamp(12px,1.7vw,17px)/1.4 'Cormorant Garamond',Georgia,serif;letter-spacing:.15em;color:#d9b8a7}
+.jp{font-size:13px;letter-spacing:.38em;margin:5px 0;color:#c5a494}
+.rule{width:1px;height:clamp(16px,3.8vh,44px);background:linear-gradient(transparent,#b79580,transparent);margin:7px 0 10px}
+.menu{width:min(100%,390px);display:grid;gap:10px}
+.menu a,.menu button{appearance:none;display:flex;align-items:center;justify-content:center;min-height:44px;width:100%;border:1px solid #c6a792b8;border-radius:0;padding:8px 12px;color:#f2d8c6;font:500 clamp(20px,2.4vh,24px)/1.12 'Cormorant Garamond',Georgia,serif;letter-spacing:.07em;text-decoration:none;background:#211719e8;cursor:pointer;position:relative;isolation:isolate;overflow:hidden;transition:background .18s,border-color .18s,color .18s}
+.menu .primary::before{content:'';position:absolute;inset:0 -4px;z-index:-1;background:linear-gradient(110deg,#5b2027,#a02e37 46%,#73242c);clip-path:polygon(0 60%,8% 23%,4% 11%,33% 16%,51% 4%,78% 12%,100% 0,91% 35%,100% 43%,87% 68%,93% 83%,59% 79%,35% 94%,0 100%)}
+.menu a:hover,.menu button:hover,.menu a:focus-visible,.menu button:focus-visible{background:#562329;border-color:#f5d6be;color:#fff4ea}
+.menu a:focus-visible,.menu button:focus-visible{outline:2px solid #f5d6be;outline-offset:3px}
+.menu .primary{border-color:#e4b7a3}
+.secondary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:3px;padding-top:13px;border-top:1px solid #b7958055}
+.secondary a,.secondary button{font-size:clamp(15px,2vh,18px);letter-spacing:.01em;min-height:42px;padding:8px 6px}
+.moons{font:400 18px Georgia,serif;letter-spacing:.25em;color:#d4ad99;margin-top:18px}
+#notice{min-height:20px;margin-top:8px;color:#e3b4a1;font-size:15px;text-align:center}
+.version{font-size:12px;color:#bd9889;letter-spacing:.12em;margin-top:8px}
+@media(min-width:1050px){body::after{background:linear-gradient(90deg,transparent 21%,#1d1517 35%,#1d1517 65%,transparent 79%)}}
+@media(max-width:700px) and (orientation:portrait){body::before{background-size:100% auto;background-position:center top}body::after{background:linear-gradient(180deg,transparent 0,#1d151710 18vw,#1d1517 55vw,#1d1517 100%),linear-gradient(90deg,transparent 11%,#1d1517e8 32%,#1d1517e8 68%,transparent 89%)}main{padding:clamp(90px,31vw,210px) 20px 24px;min-height:100dvh;justify-content:flex-start}.sigil{width:42px;height:42px}h1{font-size:clamp(31px,9vw,54px)}.menu{gap:9px}.subtitle{letter-spacing:.09em}.moons{margin-top:13px}}
+@media(max-height:650px) and (orientation:landscape){main{padding:16px 24px}.sigil{width:40px;height:40px}.rule{height:12px;margin:3px 0 6px}h1{font-size:42px}.menu{gap:6px}.menu a,.menu button{min-height:36px;font-size:19px;padding:5px 9px}.secondary a,.secondary button{min-height:35px;font-size:15px}.secondary{padding-top:7px}.moons{margin-top:8px}}
+@media(prefers-reduced-motion:reduce){.menu a,.menu button{transition:none}}
+</style><script>if(window===window.top){const u=new URL("./index.html",location.href);u.searchParams.set('view',"menu.html"+location.search+location.hash);location.replace(u.href)}</script></head><body><main>
+<div class="sigil" aria-hidden="true"><svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="currentColor" stroke-width="1.6"><path d="M50 72C18 72 9 44 14 29C32 31 43 48 50 72ZM50 72C82 72 91 44 86 29C68 31 57 48 50 72Z"/><path d="M50 71C33 50 35 33 50 18C65 33 67 50 50 71Z"/><path d="M50 76C24 83 11 68 4 54C23 55 35 61 50 76ZM50 76C76 83 89 68 96 54C77 55 65 61 50 76Z"/><path d="M24 15C11 25 8 41 13 54M76 15C89 25 92 41 87 54"/><path d="M40 89H60"/></g></svg></div>
+<h1>INFERNALIA</h1><div class="jp" lang="ja">インフェルナリア</div><div class="subtitle">Сказания преисподней</div><div class="rule" aria-hidden="true"></div>
+<nav class="menu" aria-label="Главное меню">
+<a class="primary" href="select/index.html">Начать игру</a>
+<button id="continue" type="button" title="Открыть сохранения">Продолжить</button>
+<a href="lore/grimoire.html">Гримуар</a>
+<div class="secondary">
+<a href="creator/index.html">Создать персонажа</a>
+<a href="characters/index.html">Галерея персонажей</a>
+<button id="playerGallery" type="button">Галерея игрока</button>
+<a href="settings/index.html">Настройки ИИ</a>
+</div></nav>
+<div class="moons" aria-hidden="true">☾ ☽ ● ☾ ☽</div><div id="notice" role="status"></div><div class="version">v0.7 beta</div>
+</main><script>
+const notice=document.getElementById('notice');
+document.getElementById('continue').onclick=()=>{location.href='saves/index.html'};
+document.getElementById('playerGallery').onclick=()=>{notice.textContent='Галерея игрока — следующий этап разработки.'};
+</script></body></html>
