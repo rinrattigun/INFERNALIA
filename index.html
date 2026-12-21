@@ -3,7 +3,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--gold:#c7a67b;--line:#81674f;--muted:#bdaab8}*{box-sizing:border-box}html,body{height:100%;margin:0}body{display:flex;flex-direction:column;background:#100c13;color:#f0e6db;font:18px 'Cormorant Garamond',Georgia,serif}#view{flex:1;min-height:0;width:100%;border:0;display:block}.musicbar{flex:none;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 18px;padding:8px 16px max(8px,env(safe-area-inset-bottom));background:#1d1520;border-top:1px solid var(--line);color:var(--muted)}button{color:var(--gold);background:transparent;border:1px solid var(--line);padding:5px 12px;font:inherit;cursor:pointer}input{accent-color:var(--gold);width:100px;vertical-align:middle}button:focus-visible,input:focus-visible{outline:2px solid #e8c79d;outline-offset:3px}#musicStatus:empty{display:none}#musicStatus{font-size:15px} @media(max-width:480px){.musicbar{font-size:15px;gap:5px 10px;padding:6px 8px max(6px,env(safe-area-inset-bottom))}.track{flex-basis:100%;text-align:center}input{width:75px}}
-</style></head><body>
+</style>
+<link rel="stylesheet" href="shared/theme.css?v=8">
+</head><body class="infernal-shell">
 <iframe id="view" title="INFERNALIA — игровой раздел"></iframe>
 <div class="musicbar" aria-label="Музыка новеллы"><button id="toggleMusic" type="button">♫ Включить музыку</button><label>Громкость <input id="volume" type="range" min="0" max="100" value="35" aria-label="Громкость музыки"></label><span class="track">Главная тема · SKWLKR — In Your Night</span><span id="musicStatus" role="status"></span></div>
 <audio id="bgm" src="audio/menu-theme.mp3" loop preload="metadata"></audio>

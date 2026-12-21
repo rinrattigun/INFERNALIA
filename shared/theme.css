@@ -1,0 +1,247 @@
+/* INFERNALIA — Lunar Lotus visual system. Shared by every screen. */
+:root {
+  --bg: #170f12; --panel: #29191c; --panel2: #3a2024;
+  --gold: #d3aa90; --line: #9c7164; --cream: #f0d8c6; --muted: #c3a597;
+  --rose: #a64a48; --red: #7d272f; --shadow: #10090b;
+  --corner: linear-gradient(var(--gold),var(--gold));
+}
+body.infernal-ui {
+  min-height:100vh; color:var(--cream);
+  background: linear-gradient(90deg, #180e13a8, #170e12eb 24%, #170e12f1 76%, #180e13a8),
+              linear-gradient(180deg,#160b11b8,#190c13a8 50%,#160c12d9),
+              url('../menu-background.jpg') center / cover fixed no-repeat, #170f12;
+  accent-color: #b94a50;
+  scrollbar-color:#87524d #1a1114;
+}
+.infernal-ui a {color:var(--gold)}
+.infernal-ui h1,.infernal-ui h2,.infernal-ui h3 {color:var(--cream);font-weight:500;text-shadow:0 2px 6px #10090b80}
+.infernal-ui h1 {letter-spacing:.035em}
+.infernal-ui .sub,.infernal-ui .muted,.infernal-ui .small,.infernal-ui .hint,.infernal-ui .note {color:var(--muted)}
+.infernal-ui button,.infernal-ui .btn,.infernal-ui .outline,.infernal-ui .back,.infernal-ui select {
+  color:var(--cream);border:1px solid var(--line);border-radius:0;
+  background:linear-gradient(115deg,#3b2025,#24171a);
+  box-shadow:inset 0 0 0 2px #1a11154d;
+  transition:background .18s,border-color .18s,color .18s;
+}
+.infernal-ui button:hover:not(:disabled),.infernal-ui .btn:hover,.infernal-ui .outline:hover,.infernal-ui .back:hover,
+.infernal-ui button[aria-selected=true],.infernal-ui .tile.active {
+  background:linear-gradient(110deg,#5d2028,#8e3039 56%,#482027);
+  border-color:#e4b7a3;color:#fff0e3;
+}
+.infernal-ui :is(button,a,input,select,textarea):focus-visible {
+  outline:2px solid #efb7a1;outline-offset:3px;
+}
+.infernal-ui :is(input:not([type=checkbox]):not([type=radio]):not([type=range]),textarea,select) {
+  background:#1b1215;color:var(--cream);border:1px solid #91675c;border-radius:0;
+}
+.infernal-ui :is(input,textarea)::placeholder {color:#b2978c}
+.infernal-ui label {color:var(--gold)}
+.infernal-ui :is(.panel,.slot,.detailbox,.frame,.quote,.music,.progress),
+body.infernal-select .detail {
+  position:relative;
+  border:1px solid #a47768;border-radius:2px;
+  background:linear-gradient(140deg,#342024fa,#211619fa 55%,#1a1115fa);
+  box-shadow:inset 0 0 0 4px #190e135e,inset 0 0 0 5px #895b504d,0 12px 30px #09060966;
+}
+.infernal-ui :is(.panel,.slot,.detailbox,.frame)::before,
+body.infernal-select .detail::before {
+  content:'';position:absolute;inset:5px;pointer-events:none;z-index:1;
+  background:var(--corner) left top/20px 1px,
+    var(--corner) left top/1px 20px,var(--corner) right top/20px 1px,
+    var(--corner) right top/1px 20px,var(--corner) left bottom/20px 1px,
+    var(--corner) left bottom/1px 20px,var(--corner) right bottom/20px 1px,
+    var(--corner) right bottom/1px 20px;
+  background-repeat:no-repeat;opacity:.8;
+}
+.infernal-ui .detailbox::after {content:none}
+.infernal-ui :is(.sigil,.eyebrow,.kicker) {
+  color:var(--gold);letter-spacing:.22em;
+}
+.infernal-ui .sigil,.infernal-ui header .eyebrow,
+.infernal-ui main > .eyebrow,.infernal-ui main > .kicker {
+  position:relative;padding-top:51px;line-height:1.45;
+  background:url('lotus.svg') center top / 48px 45px no-repeat;
+}
+.infernal-ui .masthead,.infernal-ui .top,.infernal-ui main > header {
+  padding-bottom:20px;
+  background:linear-gradient(90deg,transparent,#9e6d6055 30%,#d1a38a 50%,#9e6d6055 70%,transparent) center bottom / min(720px,94%) 1px no-repeat;
+}
+.infernal-ui .topline,.infernal-ui .sectionhead:after,.infernal-ui .rule {border-color:#9c7164}
+.infernal-ui .ornament,.infernal-ui .sectionhead,.infernal-ui .group {color:var(--gold)}
+.infernal-ui .tile {
+  position:relative;background:linear-gradient(145deg,#3c2429,#201619);
+  border:1px solid #906659;padding:8px;
+  box-shadow:inset 0 0 0 3px #241619,0 5px 16px #0f090c55;
+}
+.infernal-ui .tile img,.infernal-ui .tile .blank,.infernal-ui .tile .empty {
+  background:#1a1014;object-fit:contain;object-position:center;
+  border:1px solid #a478684d;
+}
+.infernal-ui .tile .num {display:none}
+.infernal-ui .portrait,.infernal-ui .detail img,.infernal-ui .person {background:#1b1115;border-color:#a47768}
+.infernal-ui .tile .empty,.infernal-ui .portrait .empty {color:#b18a7d}
+.infernal-ui .field,.infernal-ui .edge,.infernal-ui .status {border-color:#775047}
+.infernal-ui .warning,.infernal-ui .pending {color:var(--muted)}
+.infernal-ui .logo {font-weight:400;letter-spacing:.06em}
+.infernal-ui .ornament {letter-spacing:.28em}
+.infernal-ui .keyrow {min-width:0}
+.infernal-ui .keyrow input {min-width:0}
+.infernal-ui #titleField {background:#3c2226!important}
+.infernal-ui .person img {object-fit:contain}
+.infernal-ui .name {fill:var(--cream)}
+.infernal-ui .role {fill:var(--gold)}
+.infernal-ui .node .border {stroke:#d3aa90}
+.infernal-ui .node:focus .border,.infernal-ui .node.selected .border,.infernal-ui .node:hover .border {stroke:#f5c2a7}
+.infernal-ui #speaker {font-size:clamp(20px,3vw,27px);letter-spacing:.04em}
+.infernal-ui #stage {background:linear-gradient(180deg,#2c1a20e8,#1b1115fa)}
+.infernal-ui #heroPortrait {height:clamp(230px,44vh,470px)}
+.infernal-ui #save,#send,#next,#check {border-color:#cb9a83;background:linear-gradient(115deg,#67242d,#8c3039,#572329)}
+.infernal-ui #save:hover,#send:hover,#next:hover,#check:hover {background:#a13b42}
+body.infernal-saves h1 {padding-top:58px;background:url('lotus.svg') center top / 50px 47px no-repeat}
+body.infernal-saves .slot {padding:23px}
+.infernal-shell {color:var(--cream);background:#170f12}
+.infernal-shell .musicbar {background:linear-gradient(90deg,#1d1317,#3a1c24,#1d1317);border-color:#986d60;color:#d3ac99}
+.infernal-shell .musicbar button {color:var(--cream);border-color:#9d7567;background:#29191c}
+.infernal-shell input {accent-color:#b74a50}
+.infernal-loading {background:#180e12f7}
+.infernal-loading-title{color:#d3aa90}
+.infernal-loading-note{color:#c3a597}
+
+/* The illustration is a clean background plate; real controls remain separate. */
+body.infernal-menu::before {background-image:url('../menu-background.jpg');opacity:1}
+body.infernal-menu::after {
+  background:radial-gradient(ellipse at 50% 56%,#160c12b8 0%,#180d1285 23%,#160b1230 39%,transparent 65%);
+}
+.infernal-menu main {width:min(100%,520px)}
+.infernal-menu h1{font-size:clamp(34px,5.6vw,65px);text-shadow:0 2px 8px #12090c,0 0 25px #100709}
+.infernal-menu .menu{width:min(100%,370px)}
+.infernal-menu .menu a,.infernal-menu .menu button {background:#201216dc;box-shadow:inset 0 0 0 2px #e1b5a415,0 3px 14px #12090d66}
+.infernal-menu .menu .primary{background:#62242cdd}
+.infernal-menu .menu a:hover,.infernal-menu .menu button:hover {background:#69232be8}
+.infernal-menu .sigil,.infernal-menu .moons,.infernal-menu .subtitle,.infernal-menu .jp,.infernal-menu .version {text-shadow:0 2px 6px #12090c}
+.infernal-menu #notice:empty {min-height:0;margin:0}
+.infernal-menu .version{color:#e6baa5}
+
+/* The bound, illustrated grimoire: dark endpaper + warm paper reading page. */
+body.infernal-grimoire {
+  background:radial-gradient(ellipse at 50% 20%,#51222b,#170e12 72%);
+}
+.infernal-grimoire .shell {width:min(1650px,100%);padding:22px 28px 34px}
+.infernal-grimoire .book {
+  grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);overflow:visible;
+  border-radius:9px 14px 14px 9px;border:1px solid #b68b73;
+  box-shadow:0 0 0 4px #401e26,0 0 0 6px #9a5c51,0 0 0 9px #241116,
+  0 9px 0 3px #bf9980,0 12px 0 4px #5c302f,0 18px 0 5px #251218,0 28px 45px #090507b3;
+  background:#29171a;
+}
+.infernal-grimoire .navpage {border-radius:8px 0 0 8px;overflow:hidden;padding:32px clamp(23px,3vw,50px)}
+.infernal-grimoire .navart {
+  background:#2b151b url('../lore/grimoire-endpaper.jpg') center center / cover no-repeat;
+}
+.infernal-grimoire .navart svg {visibility:hidden}
+.infernal-grimoire .navpage:before {
+  background:linear-gradient(90deg,transparent 0,#170d1320 36%,#140b116e 62%,#1d1016a8 100%),
+    linear-gradient(180deg,#12090d66,transparent 36%,transparent 83%,#160b1166);
+}
+.infernal-grimoire .navpage:after {inset:15px;box-shadow:inset 0 0 0 3px #d4a38d13;border-color:#c8967d8c}
+.infernal-grimoire .brand {padding-bottom:30px;text-shadow:0 2px 8px #14090d}
+.infernal-grimoire .brand h1 {letter-spacing:.14em}
+.infernal-grimoire .group-list {width:min(64%,360px);gap:10px}
+.infernal-grimoire .group-btn,.infernal-grimoire .navlink {
+  text-align:center;border-color:#cc9d8a;position:relative;
+  background:linear-gradient(120deg,#37171fef,#201116ed);
+  box-shadow:inset 0 0 0 3px #d3a28c19,0 3px 12px #10090b77;
+  padding:12px 16px;
+}
+.infernal-grimoire .group-btn::before,.infernal-grimoire .navlink::before,
+.infernal-grimoire .group-btn::after,.infernal-grimoire .navlink::after {
+  content:'';width:5px;height:5px;border:1px solid #c79982;position:absolute;top:50%;
+  transform:translateY(-50%) rotate(45deg);pointer-events:none;
+}
+.infernal-grimoire .group-btn::before,.infernal-grimoire .navlink::before{left:5px}
+.infernal-grimoire .group-btn::after,.infernal-grimoire .navlink::after{right:5px}
+.infernal-grimoire .group-btn[aria-expanded=true],.infernal-grimoire .group-btn:hover,.infernal-grimoire .navlink:hover {
+  background:linear-gradient(100deg,#6e1d27,#9a353c,#4c1920);
+}
+.infernal-grimoire .group-panel {background:#160d12bc;padding:4px 6px;max-height:300px}
+.infernal-grimoire .chapter-btn {background:transparent}
+.infernal-grimoire .chapter-btn:hover,.infernal-grimoire .chapter-btn.active{background:#65282c}
+.infernal-grimoire .navfoot {text-shadow:0 1px 7px #10090b}
+.infernal-grimoire .readpage {
+  --corner:linear-gradient(#a66559,#a66559);
+  border-radius:0 12px 12px 0;overflow:hidden;
+  background:
+    radial-gradient(ellipse at 96% 2%,#9c34312e,transparent 28%),
+    radial-gradient(ellipse at 3% 95%,#aa49373b,transparent 25%),
+    linear-gradient(90deg,#a87866 0,#d4ad94 2.4%,#e6c6ae 7%,#f0d8c3 48%,#ead1b7 95%,#bf917b 100%);
+  padding:clamp(30px,4vw,60px);padding-bottom:36px;
+  box-shadow:inset 7px 0 18px #3a1b1838,inset -4px 0 12px #73403145;
+}
+.infernal-grimoire .readpage::before {
+  inset:16px;border:1px solid #995f547a;
+  background:var(--corner) left top/34px 2px,var(--corner) left top/2px 34px,
+    var(--corner) right top/34px 2px,var(--corner) right top/2px 34px,
+    var(--corner) left bottom/34px 2px,var(--corner) left bottom/2px 34px,
+    var(--corner) right bottom/34px 2px,var(--corner) right bottom/2px 34px;
+  background-repeat:no-repeat;opacity:.8;
+}
+.infernal-grimoire .readpage::after {
+  background:repeating-linear-gradient(3deg,transparent 0 4px,#67322b04 5px 6px),
+             url('lotus.svg') right 21px bottom 23px / 126px auto no-repeat;
+  opacity:.30;
+}
+.infernal-grimoire .read-head {border-bottom:1px solid #9a5c53;position:relative;padding-bottom:15px}
+.infernal-grimoire .read-head::after {
+  content:'';position:absolute;left:50%;bottom:-4px;width:7px;height:7px;border:1px solid #9a5c53;
+  transform:translateX(-50%) rotate(45deg);background:#e8cbb5;
+}
+.infernal-grimoire .read-head h2 {color:#4d2629}
+.infernal-grimoire .stamp {color:#9c363b;border-color:#9c363b}
+.infernal-grimoire .illustration {height:auto;min-height:0;padding:5px;background:#3a2024;border:1px solid #955e54;box-shadow:0 0 0 2px #c39883,0 4px 10px #62342a33}
+.infernal-grimoire .illustration img {width:100%;height:auto;object-fit:contain;display:block}
+.infernal-grimoire .illustration .caption {position:static;display:block;text-align:center;padding:8px;color:#edccba;background:#3a2024}
+.infernal-grimoire .illustration.portrait-illustration{
+  width:fit-content;max-width:100%;margin:24px auto 26px;padding:7px;
+  background:#382025;box-shadow:0 0 0 2px #c39883,0 0 0 4px #936156,0 6px 16px #62342a44;
+}
+.infernal-grimoire .illustration.portrait-illustration img{
+  display:block;width:auto;max-width:100%;height:auto;max-height: min(62vh,600px);object-fit:contain;
+}
+.infernal-grimoire .illustration[hidden]{display:none}
+.infernal-grimoire .circle-view img {box-shadow:0 0 0 3px #e3c1a9,0 0 0 4px #9b6456}
+.infernal-grimoire .circle-nav button,.infernal-grimoire .controls button {
+  background:linear-gradient(#edcfb9,#d4ad97);border-color:#a36a60;border-radius:0;
+  box-shadow:inset 0 0 0 2px #f4dbc64d;color:#632c2f;
+}
+.infernal-grimoire .circle-nav button[aria-current=page],.infernal-grimoire .circle-nav button:hover,
+.infernal-grimoire .controls button:hover:not(:disabled) {background:#812b33;color:#f8e4d3}
+.infernal-grimoire .content{color:#3c2525}
+.infernal-grimoire .controls{border-color:#a5685e}
+@media(min-width:851px) {
+  .infernal-grimoire .navpage{position:sticky;top:12px;align-self:start;min-height:calc(100vh - 105px)}
+}
+@media(max-width:850px) {
+  .infernal-grimoire .shell{padding:10px 12px 27px}
+  .infernal-grimoire .book{display:block}
+  .infernal-grimoire .navpage{padding:17px 18px 19px;border-radius:8px 8px 0 0}
+  .infernal-grimoire .navart{background-position:center 42%;opacity:.8}
+  .infernal-grimoire .navpage:before{background:linear-gradient(180deg,#160b1166,#160b11b8)}
+  .infernal-grimoire .brand{padding-bottom:12px}
+  .infernal-grimoire .readpage{padding:25px 20px 26px;border-radius:0 0 8px 8px}
+  .infernal-grimoire .readpage::before{inset:8px}
+  .infernal-grimoire .illustration.portrait-illustration img{max-height:65vh}
+}
+@media(max-width:700px) and (orientation:portrait){
+  body.infernal-menu::before{background-size:auto 50dvh;background-position:center top}
+  body.infernal-menu::after{background:linear-gradient(180deg,transparent,#1a101575 22vh,#1a1015e8 46vh,#1a1015 57vh)}
+  .infernal-menu main{min-height:100dvh;padding-top:clamp(150px,27vh,240px);padding-bottom:25px}
+  .infernal-menu .sigil{width:39px;height:39px}
+  .infernal-menu h1{font-size:clamp(32px,9vw,54px)}
+}
+@media(max-width:650px){
+  body.infernal-ui{background-attachment:scroll;background-size:auto,auto,auto 100vh}
+  .infernal-ui :is(.panel,.slot,.detailbox,.frame){box-shadow:inset 0 0 0 3px #190e135e,0 8px 20px #09060966}
+  .infernal-ui :is(.panel,.slot,.detailbox,.frame)::before{inset:4px}
+  .infernal-ui .tile img{object-fit:contain}
+}
+@media(prefers-reduced-motion:reduce){.infernal-ui button,.infernal-ui .btn,.infernal-ui .outline,.infernal-ui .back{transition:none}}
